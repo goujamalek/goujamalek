@@ -1,7 +1,9 @@
 # Bonjour, je suis Malek Gouja 👋
 
 🎓 Étudiante en 2ème année d'informatique de gestion à l'**ESEN** (École Supérieure de l'Économie Numérique)
+
 📊 Future **Data Scientist** : transformer les données en décisions utiles
+
 🎯 À la recherche d'un **stage en data science ou en data analysis**
 
 ## 🛠️ Compétences
